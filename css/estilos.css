@@ -1,0 +1,57 @@
+body{
+    background-color: rgb(244, 221, 221);
+}
+header {
+    position: relative;
+    margin: auto;
+    text-align: center;
+    padding: 10px;
+
+}       
+nav {
+    position: relative;
+    margin: auto;
+    width: 97%;
+    height: auto;
+    background: rgb(168, 36, 36); 
+    text-align: center;
+    padding: 10px;
+
+}
+ul {
+    position: relative;
+    margin: auto;
+    width: 50%;
+    text-align: none;
+
+}
+li {
+    display: inline-block;
+    margin: auto;
+    width: 23%;
+    line-height: normal;
+    color: rgb(255, 255, 255);
+    list-style: none;
+}
+
+nav a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+
+article {
+    position: relative;
+    padding: 10px;
+}
+footer{
+    position: relative;
+    padding: 10px;
+    background: rgb(168, 36, 36); 
+    color: rgb(255, 255, 255);;
+    text-align: center;
+}
+
+.estiloLetra{
+    color:blue;
+    font-size: large;
+}
